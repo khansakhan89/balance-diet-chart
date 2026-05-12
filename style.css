@@ -1,0 +1,17 @@
+h1{
+    color: rgb(128, 73, 179);
+    font-size: 300%;
+    text-align: center;
+}
+body{
+    background-color: rgb(217, 198, 235);
+}
+tr{
+    font-size: 200%;
+
+}
+
+table{
+margin: auto;
+}
+
